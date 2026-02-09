@@ -1,5 +1,10 @@
 Esta Es La Preparacion De La Clase De Git 
-Esta Clase Es Para 25 Estudiantes
+Esta Clase Es Para 5 Estudiantes
+Kevin Sneider Pinzon
+Sara Yeilin Garzon
+Andres Ricardo Duran
+Dairon Salazar
+Sebastian Samaca 
 Y Para La Especializacion 
 Desarrollo De Aplicaciones Movíles.
 
